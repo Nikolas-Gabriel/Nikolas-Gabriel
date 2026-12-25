@@ -1,0 +1,61 @@
+{
+  "username": "Nikolas-Gabriel",
+  "name": "Nikolas Gabriel",
+  "role": "Estudante de Cibersegurança | Desenvolvedor Web (Python, Lua, JS, HTML, CSS) | Entusiasta em Ethical Hacking & Pentesting.",
+  "location": "Brazil",
+  "photo": "profile/portrait.png",
+  "photoCrop": { "left": 0, "top": 0, "width": 340, "height": 340 },
+  "accent": "#65ffb0",
+  "about": [
+    { "message": "Desenvolvo aplicações web e automações", "date": "Atual" },
+    { "message": "Estudo Red Teaming, Ethical Hacking e Pentesting", "date": "Esta semana" },
+    { "message": "Publiquei Toyotismo Learning Platform", "date": "2026-04" },
+    { "message": "Comecei minha jornada no GitHub", "date": "2024-11" }
+  ],
+  "stack": ["Python", "Lua", "JavaScript", "HTML", "CSS", "Node.js", "Firebase", "Chart.js", "Git", "GitHub"],
+  "projects": [
+    {
+      "name": "Toyotismo-learning-platform",
+      "url": "https://github.com/Nikolas-Gabriel/Toyotismo-learning-platform",
+      "description": "Aplicação web para testar conhecimentos sobre o Sistema Toyota de Produção.",
+      "language": "JavaScript",
+      "tags": ["Firebase", "Chart.js", "Educação"]
+    },
+    {
+      "name": "Nikolas-Gabriel",
+      "url": "https://github.com/Nikolas-Gabriel/Nikolas-Gabriel",
+      "description": "Repositório do perfil no GitHub.",
+      "language": "Markdown",
+      "tags": ["GitHub", "Perfil"]
+    },
+    {
+      "name": "TJ Coffe",
+      "type": "Portfolio project",
+      "url": "https://portfolio.nikolasgabrieldev.workers.dev/#projetos",
+      "description": "Projeto de front-end apresentado no portfólio.",
+      "language": "Web",
+      "tags": ["Front-end", "Portfólio"]
+    },
+    {
+      "name": "App Web com Carrinho & Firebase",
+      "type": "Portfolio project",
+      "url": "https://portfolio.nikolasgabrieldev.workers.dev/#projetos",
+      "description": "Aplicação web de comércio com carrinho e Firebase.",
+      "language": "Web",
+      "tags": ["Firebase", "E-commerce"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "url": "https://github.com/Nikolas-Gabriel", "icon": "siGithub" },
+    { "name": "Portfolio", "url": "https://portfolio.nikolasgabrieldev.workers.dev/", "icon": "siCloudflare" },
+    { "name": "Repositories", "url": "https://github.com/Nikolas-Gabriel?tab=repositories", "icon": "siGit" },
+    { "name": "Projects", "url": "https://portfolio.nikolasgabrieldev.workers.dev/#projetos", "icon": "siJavascript" }
+  ],
+  "publicSnapshot": {
+    "date": "2026-12-25",
+    "repos": 2,
+    "stars": 1,
+    "followers": 0,
+    "languages": { "JavaScript": 9598, "CSS": 2462, "HTML": 1933 }
+  }
+}
